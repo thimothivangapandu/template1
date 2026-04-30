@@ -1,0 +1,9 @@
+span h2{
+    display: inline-block;
+    color: black;
+    padding-top:25%;
+}
+span+h2{
+    display: inline-block;
+    color: white;
+}
