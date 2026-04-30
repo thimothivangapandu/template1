@@ -6,4 +6,5 @@ span h2{
 span+h2{
     display: inline-block;
     color: white;
-}
+    padding-right: 3%;
+} 
